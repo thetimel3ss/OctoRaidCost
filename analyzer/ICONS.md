@@ -2,7 +2,7 @@
 
 Warcraft item and class artwork belongs to its respective rights holders. These files are bundled so reports do not request remote images while being viewed or printed.
 
-Items: [OctoWoW database](https://octowow.st/db/). Icon names were resolved from each exact item ID, then PNG signatures and dimensions were validated. The 511 catalog IDs map to 396 unique 64×64 images.
+Items: [OctoWoW database](https://octowow.st/db/). Icon names were resolved from each exact item ID, then PNG signatures and dimensions were validated. The 531 catalog IDs map to 409 unique 64×64 images.
 
 Classes: Wowhead/ZAM. Matching class icon paths were unavailable on the Octo database.
 
@@ -418,3 +418,27 @@ The neutral bag and ORC shield/statistics mark are original SVG drawings used by
 - https://octowow.st/db/images/icons/large/spell_nature_protectionformnature.png
 - https://octowow.st/db/images/icons/large/spell_nature_tranquility.png
 - https://octowow.st/db/images/icons/large/spell_shadow_soulleech_1.png
+
+- https://octowow.st/db/images/icons/large/inv_helmet_08.png
+- https://octowow.st/db/images/icons/large/inv_corrosive_01.png
+- https://octowow.st/db/images/icons/large/inv_elixir_of_rapid_growth_1.png
+- https://octowow.st/db/images/icons/large/inv_misc_food_64.png
+- https://octowow.st/db/images/icons/large/inv_misc_gem_bloodstone_02.png
+
+## Ravencraft additions
+
+Sapta IDs 42017–42021 and material IDs 42016 / 12808 use exact icon names verified on the [Ravencraft database](https://database.ravencraft.io/search?q=sapta%20of). Existing matching Warcraft textures are reused. The two new textures are bundled from:
+
+- https://database.ravencraft.io/icons/large/inv_misc_ambersap.png
+- https://database.ravencraft.io/icons/large/spell_shadow_shadetruesight.png
+
+- https://octowow.st/db/images/icons/large/inv_ammo_snowball.png
+
+Honeycomb Delight, Spiced Berries and their new ingredients use exact item icon names verified in the Ravencraft database. Added textures:
+
+- https://database.ravencraft.io/icons/large/cooked_honey_1.png
+- https://database.ravencraft.io/icons/large/spiced_berries_2.png
+- https://database.ravencraft.io/icons/large/honey_comb_1.png
+- https://database.ravencraft.io/icons/large/inv_misc_food_74.png
+
+- https://database.ravencraft.io/icons/large/inv_potion_57.png

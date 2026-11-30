@@ -9,7 +9,7 @@ The amounts represent estimated replacement costs, not what players actually pai
 - An English OctoWoW client.
 - **Nampower enabled in the game client.** Installing its settings addon alone is not enough.
 - A current Chrome, Edge or Firefox browser. The analyzer runs online without Python or other installations.
-- An internet connection to load a raid published on OctoWoW Chronicle.
+- An internet connection to load a raid published on a supported Chronicle server.
 - **Aux is optional**, for importing its cached market prices.
 
 ## Install
@@ -55,11 +55,15 @@ Open **[OctoRaidCost Online](https://thetimel3ss.github.io/OctoRaidCost/)** in y
 
 ## 3. Load the raid and prices
 
-1. Paste the raid's OctoWoW Chronicle instance URL and click **Load raid**.
+1. Paste an Octo, Capy, Ravencraft or Lunatic Chronicle instance URL and click **Load raid**. The analyzer detects the server from the link; an ID without a full URL defaults to Octo.
 2. Under **Price TXT from CustomData**, select `OctoRaidCost_<realm>.txt` from your game's `CustomData` folder.
 3. Check the realm, scan status, quotation coverage and price age before reviewing spending.
 
 You select the file yourself; the page cannot automatically search your game folder. Prices are read on your device and are not uploaded to GitHub or Chronicle. Only the raid download contacts Chronicle.
+
+The analyzer accepts `octo.chronicleclassic.com`, `capy.chronicleclassic.com`, `ravencraft.chronicleclassic.com` and `lunatic.chronicleclassic.com`. Cache and saved raid origins are separated by server. Older saved reports without an origin are treated as Octo reports.
+
+Loaded prices can be applied to any server or realm for comparison and testing. The selected scan remains the price basis, even when its realm differs from the raid. The shared catalog, recipes and fixed NPC prices currently use the Octo baseline; server-specific differences have not yet been validated. Addon installation and in-game scanning on other clients are not implied by analyzer support.
 
 Import only the OctoRaidCost price TXT. Chronicle combat logs and SavedVariables Lua files are not price imports.
 
@@ -74,7 +78,7 @@ The default spending total includes direct item evidence and eligible estimates.
 | **Needs review** | The item or a new use cannot be established automatically. Inspect the evidence before choosing an item and quantity, or excluding it. |
 | **Unknown / missing quotation** | The quantity is retained, but its cost is excluded from monetary totals until a price is available. |
 | **Outside catalog** | The log identifies an item that the addon does not search. You can enter its price manually. |
-| **Usage only** | The action is counted separately from spending, such as soulstones, Innervate and rogue poison applications. |
+| **Usage only** | The action is counted separately from spending, such as conjured stones and Innervate. |
 
 Use **Pending decisions** to review unresolved evidence or fill missing quotations. An identified item without a price does not need another identity decision.
 
@@ -107,7 +111,7 @@ To get the analyzer link in game, click **Analyzer** at the bottom-right of the 
 - **Save PDF — this player** or **Save PDF — all players** opens the browser print dialog. Choose **Save as PDF**. Select detailed pages or compact cards; printing follows the active filters.
 - **Export CSV** saves the eligible consumable rows under the current filters.
 - **Download share summary** saves a readable text summary.
-- **Save report** keeps a snapshot with its prices and review decisions. You can reopen it or compare reports from the same realm.
+- **Save report** keeps a snapshot with its prices and review decisions. You can reopen it or compare reports from the same Chronicle server and realm.
 - **Download JSON** creates a portable report backup. **Restore JSON** opens that backup later.
 
 Browser history is local to the browser and analyzer address. To move reports from the previous local analyzer, use **Download JSON** there and **Restore JSON** on the online page. Download backups before clearing browser data or changing browsers. Older saved reports retain their original analysis; reload the Chronicle raid to use updated analysis rules.
@@ -151,9 +155,9 @@ If reset reports a file-writing failure, fix the problem and run `/orc reset` ag
 
 Use **Overview** for raid totals, player rankings and spending composition. Click anywhere on a player’s highlighted ranking row, or their name in the complete breakdown to open **Players** with that player selected. Open **Players** for individual reports and PDF/TXT exports, **Prices** for quotations and manual prices, **Evidence** for ambiguous uses, and **History** for saved reports and backups. Filters and general exports remain available under **Filters & exports**.
 
-NPC prices use base prices before reputation discounts. Enriched Manna Biscuit is valued at 12 silver each (five for 60 silver). Stratholme Holy Water uses a zero loot valuation; its uses remain counted. Mana Ruby uses appear separately from consumable spending. Simple Slingshot is consumed on use and is valued per unit using its AH quotation. Update the addon and run a new AH scan to collect prices for newly added tradeable items.
+NPC prices use base prices before reputation discounts. Enriched Manna Biscuit is valued at 12 silver each (five for 60 silver). Stratholme Holy Water uses a zero loot valuation; its uses remain counted. Mana Ruby (Replenish Mana #10058) and Wrathstone uses appear separately from consumable spending; both are conjured, excluded from AH searches and have no ingredient recipes. Simple Slingshot is consumed on use and is valued per unit using its AH quotation. Update the addon and run a new AH scan to collect prices for newly added tradeable items.
 
-Rogue poisons use crafting costs from fixed NPC reagent prices, before reputation discounts. All six poison families and their ranks are supported without an AH scan. Each eligible weapon application consumes one dose; charges on the poisoned weapon are not extra applications. Already-active effects and ambiguous uses do not automatically add costs. Manual item or ingredient prices can override these estimates.
+Rogue poisons use crafting costs from fixed NPC reagent prices, before reputation discounts. All seven poison families, including both Corrosive Poison ranks, and their ranks are supported without an AH scan. Each eligible weapon application consumes one dose; charges on the poisoned weapon are not extra applications. Already-active effects and ambiguous uses do not automatically add costs. Manual item or ingredient prices can override these estimates.
 
 Mana Citrine, Healthstones and Felstone are tracked as free class items. Sprouted Frond uses a zero quest-reward valuation. Boss-summoning lures, companion collection actions, the supported permanent armor kits and Tinyhoof's cosmetic balm are excluded from spending and usage summaries; their original evidence remains available. Aromatic Berries can use an AH quotation or its Survival ingredient recipe.
 
@@ -161,7 +165,9 @@ Mana Citrine, Healthstones and Felstone are tracked as free class items. Sproute
 
 **Smart scan** is the default. It searches ready consumables first, then only the ingredients needed for recipes whose finished item has no quotation. Materials are searched once and reused across recipes. For a crafted ingredient, it first checks the item itself and expands its recipe only if necessary. Items with fixed NPC or zero valuations do not need AH searches.
 
-**Full scan** searches all registered auctionable consumables and ingredients. Both buttons become **Stop** while active and block the other mode. Hover over buttons for explanations. Smart scan progress shows **Consumables**, then **Ingredients**; the ingredient total can grow when intermediate recipes need to be expanded.
+The current catalog starts Smart scan with **260 consumables**. Compact Harvest Reaper Kit, Elixir of Rapid Growth and Smoked Desert Dumplings are included; their auctionable ingredients are requested only when the finished item lacks a price. Sandworm Meat is an ingredient-only search. Corrosive Poison uses NPC reagents, and conjured items do not trigger ingredient searches.
+
+**Full scan** searches all **410** registered auctionable consumables and ingredients. Both buttons become **Stop** while active and block the other mode. Hover over buttons for explanations. Smart scan progress shows **Consumables**, then **Ingredients**; the ingredient total can grow when intermediate recipes need to be expanded.
 
 The last used mode is saved. Existing Quick scan settings migrate to Smart scan; an explicitly saved Full scan preference remains Full scan. Use `/orc scan smart`, `/orc scan full` or `/orc scan` to reuse the selection. Aux imports use the same fallback logic on their cached quotations.
 
@@ -204,3 +210,17 @@ Boss-summoning actions such as **Extinguish / Gurubashi Mojo Madness (#19931)** 
 If the selected price scan is more than three days old, an informational warning appears below the raid/TXT loading panel, before the filters, in every view. It shows the capture date and recommends a new AH scan with `/orc`, followed by loading the updated TXT from `CustomData`. There are no warning buttons and analysis remains available with the current prices. The warning disappears when a recent scan is selected or imported.
 
 Age is measured from the capture timestamp inside the TXT, not the file's modification date. Raid dates and analyzer versions do not affect this warning; older snapshots may still be used for historical reports. An unknown capture date remains labeled as unknown. A fresh Aux import does not prove its historical market observations are recent.
+
+### Identified effects with unknown use time
+
+A uniquely identified buff application corroborated by active-at-pull evidence is shown as **Identified effect · Use time unknown**. It does not require identity review and does not prove a new consumption at the buff timestamp. Enable **Include already-active consumables** to include at most one initial estimated unit per player/item. Repeated buff observations do not add uses; separately recorded later uses remain eligible. Ambiguous effects, received bandages and heal-only evidence retain their existing protections. Reload the Chronicle link to apply updated evidence rules to older saved reports.
+
+### Saptas (Ravencraft database)
+
+Sapta of Communion, Harmony, Kinship, Resilience and Tranquility are BoP rewards from repeatable Grathnol quests. They are not searched on the AH. Each exchange produces one Sapta from one Timbermaw Sap plus one Icecap, Heart of the Wild, Sungrass, Essence of Undeath or Elemental Air, respectively. The analyzer estimates their cost from these materials. Timbermaw Sap and Essence of Undeath are ingredient searches: Full scan includes them; Smart scan requests them for the supported quest exchanges. Spell mappings and exchange requirements use the Ravencraft database; availability on other servers has not been verified.
+
+Snowball (#17202) uses the NPC base price of **20 copper per unit** (five for 1 silver), before discounts. It is excluded from AH searches, and each eligible recorded use is valued as one unit.
+
+Honeycomb Delight and Spiced Berries are included in ready-item AH searches. Honeycomb Delight is valued per unit from one Timbermaw Honeycomb plus one Timbermaw Sap, divided by ten output units. Timbermaw Honeycomb uses the NPC base price of 50 silver per unit. Spiced Berries produces one unit from one Sour Mountain Berry, one Remedy Herbs and two Hot Spices. Smart scan requests auctionable ingredients when finished-item prices are unavailable; NPC ingredients do not require AH searches.
+
+Elixir of Ogre's Strength (#3391) is identified by Strength #3164. Its Alchemy recipe produces one unit from one Earthroot, one Kingsblood and one Leaded Vial. Smart scan prefers the finished-item quotation and searches its auctionable ingredients only when that quotation is unavailable.

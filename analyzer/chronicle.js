@@ -85,7 +85,7 @@ const ORCChronicle=(()=>{
    const recorded=evidence.some(e=>e.item===item&&item&&e.consumed&&e.kind!==7&&(e.kind===1||e.confidence===1));
    const timestamps=evidence.filter(e=>e.consumed&&e.kind!==7).map(e=>e.consumed),timestamp=timestamps.length?Math.min(...timestamps):0;
    let status=item&&!recorded&&timestamp?'inferred':item&&timestamp?'observed':item?'active':'ambiguous';
-   if(!recorded&&['Food','Drink'].includes(chosen.spell))status='recovery';
+   if(!recorded&&!(catalog[item]?.useSpell>0&&catalog[item].useSpell===chosen.spell_id)&&['Food','Drink'].includes(chosen.spell))status='recovery';
    const eligible=status==='inferred'&&evidence.some(e=>[2,9].includes(e.kind)&&e.consumed);
    const name=catalog[item]?.name||itemNames[item]||chosen.name||chosen.spell||'Unidentified consumable';
    const candidates=[...new Set([...evidence.flatMap(e=>e.candidates),...exact,...mapped])].sort((a,b)=>a-b);
@@ -98,8 +98,14 @@ const ORCChronicle=(()=>{
    const bandageReceived=status==='inferred'&&!eligible&&/\bbandage\b/i.test(name)&&evidence.some(e=>e.kind===3)
     &&!evidence.some(e=>[1,2,9].includes(e.kind)&&e.consumed);
    const reason=preference?preference.name+' preferred by ORC policy for shared '+preference.effect+' #'+preference.spell+'; estimated use, not direct identification ('+preference.alternative+' remains a candidate)':bandageReceived?'Bandage effect received; no cast by this player recorded. Another player may have applied the bandage; no automatic spending':status==='observed'?'Item ID and use timestamp recorded':eligible?'One compatible item and a timestamped cast/out-of-combat use; eligible estimate':status==='inferred'?'One compatible item, but no cast proves a new use':status==='active'?'Effect already active; use time unknown':status==='recovery'?'Generic food/drink observations may repeat':'Several or conflicting item candidates; no automatic selection';
+   // A uniquely identified buff corroborated as active is not a timestamped new use.
+   // Keep the original aura timestamp in evidence, but do not expose it as a consumption time.
+   const identifiedEffect=status==='inferred'&&!eligible&&!bandageReceived
+    &&!evidence.some(e=>e.kind===4)&&evidence.some(e=>e.kind===3)&&evidence.some(e=>e.kind===7)
+    &&item>0&&!/\bbandage\b/i.test(name);
+   if(identifiedEffect)status='active';
    const meta=catalog[item]||{};
-   ledger.push({id:consume,player,item,name,status,quantity:1,candidates,candidateDetails:candidates.map(i=>({item:i,name:catalog[i]?.name||itemNames[i]||'Item '+i})),charges:meta.charges??1,free:meta.free??false,category:category(name),timestamp,itemSource:recorded?'recorded':item?'effect':'unknown',effectName:chosen.spell,effectSpellId:chosen.spell_id??0,encounter:assigned,projections,eligible,reason,...(preference?{selectionPolicy:preference.policy}:{}),evidence:evidence.map(e=>({id:e.evidence,kind:e.kind,confidence:e.confidence,spell:e.spell,spellId:e.spell_id??0,consumed:e.consumed,observed:e.observed}))});
+   ledger.push({id:consume,player,item,name,status,quantity:1,candidates,candidateDetails:candidates.map(i=>({item:i,name:catalog[i]?.name||itemNames[i]||'Item '+i})),charges:meta.charges??1,free:meta.free??false,category:category(name),timestamp:identifiedEffect?0:timestamp,...(identifiedEffect?{identifiedEffect:true}:{}),itemSource:recorded?'recorded':item?'effect':'unknown',effectName:chosen.spell,effectSpellId:chosen.spell_id??0,encounter:assigned,projections,eligible,reason:identifiedEffect?'Identified effect; use time unknown. Active-at-pull evidence does not prove a new use':reason,...(preference?{selectionPolicy:preference.policy}:{}),evidence:evidence.map(e=>({id:e.evidence,kind:e.kind,confidence:e.confidence,spell:e.spell,spellId:e.spell_id??0,consumed:e.consumed,observed:e.observed}))});
   }
   const direct=new Map(ledger.filter(r=>r.status==='observed').map(r=>[JSON.stringify([r.player,r.item,r.timestamp]),r]));
   const filtered=[];let correlated=0;
@@ -107,7 +113,7 @@ const ORCChronicle=(()=>{
   const totals=new Map();for(const r of filtered){const key=JSON.stringify([r.player,r.item,r.name,r.status,r.candidates]);totals.set(key,(totals.get(key)||0)+1);}
   const rows=[...totals].sort((a,b)=>compare(JSON.parse(a[0]),JSON.parse(b[0]))).map(([key,quantity])=>{const [player,item,name,status,candidates]=JSON.parse(key);return {player,item,name,status,candidates,quantity,charges:catalog[item]?.charges??1,free:catalog[item]?.free??false};});
   const statuses={};for(const r of filtered)statuses[r.status]=(statuses[r.status]||0)+1;
-  return {schema:2,analysisVersion:2,name:instance.name??null,guild:instance.guild?.name??null,realm:instance.realm_name??null,slug:instance.slug??null,players,encounters,start:encounters.length?Math.min(...encounters.map(e=>e.start)):0,end:encounters.length?Math.max(...encounters.map(e=>e.end)):0,ledger:filtered,rows,observations:events.length,evidence:seen.size,diagnostics:{correlated,groups:filtered.length,statuses}};
+  return {schema:2,analysisVersion:3,name:instance.name??null,guild:instance.guild?.name??null,realm:instance.realm_name??null,slug:instance.slug??null,players,encounters,start:encounters.length?Math.min(...encounters.map(e=>e.start)):0,end:encounters.length?Math.max(...encounters.map(e=>e.end)):0,ledger:filtered,rows,observations:events.length,evidence:seen.size,diagnostics:{correlated,groups:filtered.length,statuses}};
  }
  return {decode,decodeFrames,summarize,varint,fields,bounded};
 })();

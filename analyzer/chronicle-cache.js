@@ -31,8 +31,8 @@ const ORCChronicleCache=(()=>{
  };
  function create(store=storage,now=()=>Date.now()){
   const pending=new Map();
-  async function retrieve(slug,fetchPayload,validate,onHit){
-   const key='v1:'+slug;let cached;
+  async function retrieve(slug,fetchPayload,validate,onHit,server){
+   const key='v1:'+(server==='octo.chronicleclassic.com'?'':server+':')+slug;let cached;
    try{cached=await store.read(key);}catch{}
    if(cached&&Number.isFinite(cached.storedAt)&&now()>=cached.storedAt&&now()-cached.storedAt<TTL){
     try{const value=await validate(cached.payload);onHit?.();return value;}catch{}
@@ -43,10 +43,11 @@ const ORCChronicleCache=(()=>{
    if(bytes<=MAX_BYTES)try{await store.write(key,{storedAt:now(),payload,bytes});}catch{}
    return value;
   }
-  return {load(slug,fetchPayload,validate,onHit){
-   if(!/^[-\w]{1,80}$/.test(slug||''))return Promise.reject(Error('Invalid raid URL'));
-   if(!pending.has(slug))pending.set(slug,retrieve(slug,fetchPayload,validate,onHit).finally(()=>pending.delete(slug)));
-   return pending.get(slug);
+  return {load(slug,fetchPayload,validate,onHit,server='octo.chronicleclassic.com'){
+   if(!['octo','capy','ravencraft','lunatic'].some(name=>server===name+'.chronicleclassic.com')||!/^[-\w]{1,80}$/.test(slug||''))return Promise.reject(Error('Invalid raid URL'));
+   const key=server+':'+slug;
+   if(!pending.has(key))pending.set(key,retrieve(slug,fetchPayload,validate,onHit,server).finally(()=>pending.delete(key)));
+   return pending.get(key);
   }};
  }
  return {TTL,create,...create()};

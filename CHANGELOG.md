@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.8.2 — 2026-11-30
+
+- Removed the optional desktop scripts that opened the online analyzer.
+- Added Elixir of Ogre's Strength #3391 with Strength #3164 mapping, its one-unit Alchemy recipe and ready-item AH search with Smart ingredient fallback.
+- Added Honeycomb Delight and Spiced Berries with exact use-spell mappings, crafting recipes and Smart scan ingredient fallback; applied the ten-unit Honeycomb Delight yield and Timbermaw Honeycomb NPC price.
+- Retained eligible item-specific food casts when a database-verified use spell identifies the item, while keeping generic food/drink observations outside automatic spending.
+- Added Snowball #17202 with a fixed NPC base price of 20 copper per unit (five for 1 silver), exact use-spell mapping and exclusion from AH searches.
+- Added five Ravencraft Saptas with exact effect mappings and BoP quest-exchange pricing; excluded finished Saptas from AH searches and added Timbermaw Sap and Essence of Undeath as ingredient searches.
+- Added Compact Harvest Reaper Kit, Elixir of Rapid Growth and Smoked Desert Dumplings to AH searches, with crafting recipes and Sandworm Meat as a scan material.
+- Added both Corrosive Poison ranks with NPC reagent costs outside AH searches; registered Wrathstone as conjured and mapped Mana Ruby to Replenish Mana #10058 without ingredient or AH costs.
+- Assigned Soothing Spices its NPC base unit price and removed it from AH searches.
+- Recognized uniquely identified buff effects corroborated by active-at-pull evidence without identity review; retained unknown use times and optional deduplicated initial estimates.
+- Added Chronicle URL support for Capy, Ravencraft and Lunatic, with server-specific raid caches, saved origins and report links.
+- Allowed loaded price scans across servers and realms, including ingredient estimates, while displaying the selected price realm.
+
+
 ## 0.8.1 — 2026-11-28
 
 - Added an ORC shield favicon with SVG and PNG assets on the landing page and analyzer.

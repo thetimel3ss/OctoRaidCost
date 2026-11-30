@@ -1,7 +1,7 @@
 'use strict';
 /* Pure pricing/filter logic, shared by the UI and regression tests. */
 const ORC = (()=>{
- const free=r=>r.free||/conjured|healthstone|soulstone|spellstone|felstone|^mana (?:ruby|citrine)$/i.test(r.name||'');
+ const free=r=>r.free||/conjured|healthstone|soulstone|spellstone|felstone|wrathstone|^mana (?:ruby|citrine)$/i.test(r.name||'');
  const ignoredItems={
   19931:'Boss-summoning reagent; not a player consumable',
   23684:'Unobtainable item; excluded from raid spending',
@@ -41,8 +41,7 @@ const ORC = (()=>{
   if(validPrice(ctx.manual?.[item]))return {value:ctx.manual[item],source:'Manual',kind:'manual'};
   if(validPrice(meta.fixedCopper))return {value:meta.fixedCopper/10000,source:meta.fixedPriceLabel||'Fixed item valuation',kind:'fixed'};
   if(validPrice(meta.vendorCopper))return {value:meta.vendorCopper/10000,source:'NPC vendor (base price; discounts not applied)',kind:'vendor'};
-  const compatible=!ctx.raid?.realm||ctx.scan?.realm===ctx.raid.realm;
-  const entry=compatible&&meta.auction!==false?ctx.scan?.prices?.[item]:null;
+  const entry=meta.auction!==false?ctx.scan?.prices?.[item]:null;
   let n=ctx.policy==='median'?entry?.medianCopper:ctx.policy==='historical'?entry?.historicalCopper:entry?.copper;
   let source=ctx.policy==='median'?'Scan median':ctx.policy==='historical'?'Aux historical':'Minimum buyout';
   if(!validPrice(n)&&ctx.policy==='median'&&validPrice(entry?.copper)){n=entry.copper;source='Minimum (median unavailable)';}
@@ -68,7 +67,7 @@ const ORC = (()=>{
    const best=complete[0];
    return {...best,source:'Ingredients (estimated)'+(best.route?' · '+(recipe.name?recipe.name+' · ':'')+best.route:'')};
   }
-  return {value:null,source:compatible?'No quotation':'Realm mismatch'};
+  return {value:null,source:'No quotation'};
  }
  function unit(row,ctx){if(trackingPolicy(row).only)return {value:0,source:trackingPolicy(row).reason};if(free(row))return {value:0,source:'Class / conjured item'};return quote(row.item,ctx);}
  function perUse(row,ctx){const q=unit(row,ctx);return {...q,value:q.value===null?null:q.value/Math.max(1,ctx.charges?.[row.item]||row.charges||ctx.catalog?.[row.item]?.charges||1)};}
@@ -90,7 +89,7 @@ const ORC = (()=>{
   return row.status==='active'&&Number.isInteger(row.item)&&row.item>0&&!trackingPolicy(row).only&&!/\bbandage\b/i.test(row.name||'');
  }
  function activeObservation(row,raid){
-  const times=(row.evidence||[]).filter(e=>e.kind===7&&Number.isFinite(e.observed)&&e.observed>0).map(e=>e.observed);
+  const times=(row.evidence||[]).filter(e=>(e.kind===7||row.identifiedEffect&&e.kind===3)&&Number.isFinite(e.observed)&&e.observed>0).map(e=>e.observed);
   if(times.length)return Math.min(...times);
   return (raid.encounters||[]).find(e=>e.id===row.encounter)?.start||0;
  }

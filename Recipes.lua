@@ -1,5 +1,228 @@
 -- Shared data for the addon and analyzer. Use literal tables only.
 OctoRaidCostRecipes = {
+  [3391] = {
+    ["name"] = "Elixir of Ogre's Strength",
+    ["yield"] = 1,
+    ["label"] = "Alchemy craft",
+    ["ingredients"] = {
+      {
+        ["item"] = 2449,
+        ["quantity"] = 1,
+      },
+      {
+        ["item"] = 3356,
+        ["quantity"] = 1,
+      },
+      {
+        ["item"] = 3372,
+        ["quantity"] = 1,
+      },
+    },
+  },
+  [42186] = {
+    ["name"] = "Honeycomb Delight",
+    ["yield"] = 10,
+    ["label"] = "Cooking craft",
+    ["ingredients"] = {
+      {
+        ["item"] = 42293,
+        ["quantity"] = 1,
+      },
+      {
+        ["item"] = 42016,
+        ["quantity"] = 1,
+      },
+    },
+  },
+  [42130] = {
+    ["name"] = "Spiced Berries",
+    ["yield"] = 1,
+    ["label"] = "Survival craft",
+    ["ingredients"] = {
+      {
+        ["item"] = 51711,
+        ["quantity"] = 1,
+      },
+      {
+        ["item"] = 42005,
+        ["quantity"] = 1,
+      },
+      {
+        ["item"] = 2692,
+        ["quantity"] = 2,
+      },
+    },
+  },
+  [42017] = {
+    ["name"] = "Sapta of Harmony",
+    ["yield"] = 1,
+    ["label"] = "Grathnol quest exchange #41902",
+    ["ingredients"] = {
+      {
+        ["item"] = 42016,
+        ["quantity"] = 1,
+      },
+      {
+        ["item"] = 10286,
+        ["quantity"] = 1,
+      },
+    },
+  },
+  [42018] = {
+    ["name"] = "Sapta of Communion",
+    ["yield"] = 1,
+    ["label"] = "Grathnol quest exchange #41901",
+    ["ingredients"] = {
+      {
+        ["item"] = 42016,
+        ["quantity"] = 1,
+      },
+      {
+        ["item"] = 13467,
+        ["quantity"] = 1,
+      },
+    },
+  },
+  [42019] = {
+    ["name"] = "Sapta of Tranquility",
+    ["yield"] = 1,
+    ["label"] = "Grathnol quest exchange #41900",
+    ["ingredients"] = {
+      {
+        ["item"] = 42016,
+        ["quantity"] = 1,
+      },
+      {
+        ["item"] = 7069,
+        ["quantity"] = 1,
+      },
+    },
+  },
+  [42020] = {
+    ["name"] = "Sapta of Kinship",
+    ["yield"] = 1,
+    ["label"] = "Grathnol quest exchange #41903",
+    ["ingredients"] = {
+      {
+        ["item"] = 42016,
+        ["quantity"] = 1,
+      },
+      {
+        ["item"] = 8838,
+        ["quantity"] = 1,
+      },
+    },
+  },
+  [42021] = {
+    ["name"] = "Sapta of Resilience",
+    ["yield"] = 1,
+    ["label"] = "Grathnol quest exchange #41904",
+    ["ingredients"] = {
+      {
+        ["item"] = 42016,
+        ["quantity"] = 1,
+      },
+      {
+        ["item"] = 12808,
+        ["quantity"] = 1,
+      },
+    },
+  },
+  [4391] = {
+    ["name"] = "Compact Harvest Reaper Kit",
+    ["yield"] = 1,
+    ["label"] = "Engineering craft",
+    ["ingredients"] = {
+      {
+        ["item"] = 4387,
+        ["quantity"] = 2,
+      },
+      {
+        ["item"] = 4382,
+        ["quantity"] = 1,
+      },
+      {
+        ["item"] = 4389,
+        ["quantity"] = 2,
+      },
+      {
+        ["item"] = 4234,
+        ["quantity"] = 4,
+      },
+    },
+  },
+  [47408] = {
+    ["name"] = "Corrosive Poison",
+    ["yield"] = 1,
+    ["label"] = "NPC reagents (base crafting cost)",
+    ["ingredients"] = {
+      {
+        ["item"] = 8924,
+        ["quantity"] = 3,
+      },
+      {
+        ["item"] = 5173,
+        ["quantity"] = 3,
+      },
+      {
+        ["item"] = 8925,
+        ["quantity"] = 1,
+      },
+    },
+  },
+  [47409] = {
+    ["name"] = "Corrosive Poison II",
+    ["yield"] = 1,
+    ["label"] = "NPC reagents (base crafting cost)",
+    ["ingredients"] = {
+      {
+        ["item"] = 8924,
+        ["quantity"] = 3,
+      },
+      {
+        ["item"] = 5173,
+        ["quantity"] = 3,
+      },
+      {
+        ["item"] = 8925,
+        ["quantity"] = 1,
+      },
+    },
+  },
+  [56113] = {
+    ["name"] = "Elixir of Rapid Growth",
+    ["yield"] = 1,
+    ["label"] = "Alchemy craft",
+    ["ingredients"] = {
+      {
+        ["item"] = 4625,
+        ["quantity"] = 1,
+      },
+      {
+        ["item"] = 7068,
+        ["quantity"] = 1,
+      },
+      {
+        ["item"] = 3372,
+        ["quantity"] = 1,
+      },
+    },
+  },
+  [20452] = {
+    ["name"] = "Smoked Desert Dumplings",
+    ["yield"] = 1,
+    ["label"] = "Cooking craft",
+    ["ingredients"] = {
+      {
+        ["item"] = 20424,
+        ["quantity"] = 1,
+      },
+      {
+        ["item"] = 3713,
+        ["quantity"] = 1,
+      },
+    },
+  },
   [42131] = {
     ["name"] = "Aromatic Berries",
     ["yield"] = 1,
