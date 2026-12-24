@@ -2,7 +2,7 @@
 
 Warcraft item and class artwork belongs to its respective rights holders. These files are bundled so reports do not request remote images while being viewed or printed.
 
-Items: [OctoWoW database](https://octowow.st/db/). Icon names were resolved from each exact item ID, then PNG signatures and dimensions were validated. The 531 catalog IDs map to 409 unique 64×64 images.
+Items: [OctoWoW database](https://octowow.st/db/). Icon names were resolved from each exact item ID, then PNG signatures and dimensions were validated. The 532 catalog IDs map to 410 unique 64×64 images.
 
 Classes: Wowhead/ZAM. Matching class icon paths were unavailable on the Octo database.
 
@@ -442,3 +442,5 @@ Honeycomb Delight, Spiced Berries and their new ingredients use exact item icon 
 - https://database.ravencraft.io/icons/large/inv_misc_food_74.png
 
 - https://database.ravencraft.io/icons/large/inv_potion_57.png
+
+- https://octowow.st/db/images/icons/large/inv_misc_food_26.png

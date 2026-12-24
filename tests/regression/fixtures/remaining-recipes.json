@@ -1,0 +1,2510 @@
+[
+  {
+    "item": 929,
+    "name": "Healing Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 2453,
+        "quantity": 1
+      },
+      {
+        "item": 2450,
+        "quantity": 1
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 2457,
+    "name": "Elixir of Minor Agility",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 2452,
+        "quantity": 1
+      },
+      {
+        "item": 765,
+        "quantity": 1
+      },
+      {
+        "item": 3371,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 2458,
+    "name": "Elixir of Minor Fortitude",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 2449,
+        "quantity": 2
+      },
+      {
+        "item": 2447,
+        "quantity": 1
+      },
+      {
+        "item": 3371,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 2459,
+    "name": "Swiftness Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 2452,
+        "quantity": 1
+      },
+      {
+        "item": 2450,
+        "quantity": 1
+      },
+      {
+        "item": 3371,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 2633,
+    "name": "Jungle Remedy",
+    "yield": 2,
+    "ingredients": [
+      {
+        "item": 42005,
+        "quantity": 4
+      },
+      {
+        "item": 42143,
+        "quantity": 2
+      },
+      {
+        "item": 4595,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 3382,
+    "name": "Weak Troll's Blood Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 2447,
+        "quantity": 1
+      },
+      {
+        "item": 2449,
+        "quantity": 2
+      },
+      {
+        "item": 3371,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 3383,
+    "name": "Elixir of Wisdom",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 785,
+        "quantity": 1
+      },
+      {
+        "item": 2450,
+        "quantity": 2
+      },
+      {
+        "item": 3371,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 3384,
+    "name": "Minor Magic Resistance Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 785,
+        "quantity": 3
+      },
+      {
+        "item": 3355,
+        "quantity": 1
+      },
+      {
+        "item": 3371,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 3386,
+    "name": "Elixir of Poison Resistance",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 1288,
+        "quantity": 1
+      },
+      {
+        "item": 2453,
+        "quantity": 1
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 3387,
+    "name": "Limited Invulnerability Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 8839,
+        "quantity": 2
+      },
+      {
+        "item": 8845,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 3388,
+    "name": "Strong Troll's Blood Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 2453,
+        "quantity": 2
+      },
+      {
+        "item": 2450,
+        "quantity": 2
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 3389,
+    "name": "Elixir of Defense",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 3355,
+        "quantity": 1
+      },
+      {
+        "item": 3820,
+        "quantity": 1
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 3390,
+    "name": "Elixir of Lesser Agility",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 3355,
+        "quantity": 1
+      },
+      {
+        "item": 2452,
+        "quantity": 1
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 3823,
+    "name": "Lesser Invisibility Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 3818,
+        "quantity": 1
+      },
+      {
+        "item": 3355,
+        "quantity": 1
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 3824,
+    "name": "Shadow Oil",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 3818,
+        "quantity": 4
+      },
+      {
+        "item": 3369,
+        "quantity": 2
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 3826,
+    "name": "Mighty Troll's Blood Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 3357,
+        "quantity": 1
+      },
+      {
+        "item": 2453,
+        "quantity": 1
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 3827,
+    "name": "Mana Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 3820,
+        "quantity": 1
+      },
+      {
+        "item": 3356,
+        "quantity": 1
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 3828,
+    "name": "Elixir of Detect Lesser Invisibility",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 3358,
+        "quantity": 1
+      },
+      {
+        "item": 3818,
+        "quantity": 1
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 3829,
+    "name": "Frost Oil",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 3358,
+        "quantity": 4
+      },
+      {
+        "item": 3819,
+        "quantity": 2
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 3928,
+    "name": "Superior Healing Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 8838,
+        "quantity": 1
+      },
+      {
+        "item": 3358,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 4390,
+    "name": "Iron Grenade",
+    "yield": 2,
+    "ingredients": [
+      {
+        "item": 3575,
+        "quantity": 1
+      },
+      {
+        "item": 4377,
+        "quantity": 1
+      },
+      {
+        "item": 4306,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 4392,
+    "name": "Advanced Target Dummy",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 4387,
+        "quantity": 1
+      },
+      {
+        "item": 4382,
+        "quantity": 1
+      },
+      {
+        "item": 4389,
+        "quantity": 1
+      },
+      {
+        "item": 4234,
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "item": 4623,
+    "name": "Lesser Stoneshield Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 3858,
+        "quantity": 1
+      },
+      {
+        "item": 3821,
+        "quantity": 1
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 5473,
+    "name": "Scorpid Surprise",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 5466,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 5474,
+    "name": "Roasted Kodo Meat",
+    "yield": 2,
+    "ingredients": [
+      {
+        "item": 5467,
+        "quantity": 1
+      },
+      {
+        "item": 2678,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 5478,
+    "name": "Dig Rat Stew",
+    "yield": 2,
+    "ingredients": [
+      {
+        "item": 5051,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 5525,
+    "name": "Boiled Clams",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 5503,
+        "quantity": 1
+      },
+      {
+        "item": 159,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 5631,
+    "name": "Rage Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 5635,
+        "quantity": 1
+      },
+      {
+        "item": 2450,
+        "quantity": 1
+      },
+      {
+        "item": 3371,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 5632,
+    "name": "Cowardly Flight Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 5636,
+        "quantity": 1
+      },
+      {
+        "item": 3356,
+        "quantity": 1
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 5633,
+    "name": "Great Rage Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 5637,
+        "quantity": 1
+      },
+      {
+        "item": 3356,
+        "quantity": 1
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 5634,
+    "name": "Free Action Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 6370,
+        "quantity": 2
+      },
+      {
+        "item": 3820,
+        "quantity": 1
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 5996,
+    "name": "Elixir of Water Breathing",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 3820,
+        "quantity": 1
+      },
+      {
+        "item": 6370,
+        "quantity": 2
+      },
+      {
+        "item": 3371,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 6048,
+    "name": "Shadow Protection Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 3369,
+        "quantity": 1
+      },
+      {
+        "item": 3356,
+        "quantity": 1
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 6049,
+    "name": "Fire Protection Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 4402,
+        "quantity": 1
+      },
+      {
+        "item": 6371,
+        "quantity": 1
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 6050,
+    "name": "Frost Protection Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 3819,
+        "quantity": 1
+      },
+      {
+        "item": 3821,
+        "quantity": 1
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 6051,
+    "name": "Holy Protection Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 2453,
+        "quantity": 1
+      },
+      {
+        "item": 2452,
+        "quantity": 1
+      },
+      {
+        "item": 3371,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 6052,
+    "name": "Nature Protection Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 3357,
+        "quantity": 1
+      },
+      {
+        "item": 3820,
+        "quantity": 1
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 6149,
+    "name": "Greater Mana Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 3358,
+        "quantity": 1
+      },
+      {
+        "item": 3821,
+        "quantity": 1
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 6372,
+    "name": "Swim Speed Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 2452,
+        "quantity": 1
+      },
+      {
+        "item": 6370,
+        "quantity": 1
+      },
+      {
+        "item": 3371,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 6373,
+    "name": "Elixir of Firepower",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 6371,
+        "quantity": 2
+      },
+      {
+        "item": 3356,
+        "quantity": 1
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 6452,
+    "name": "Anti-Venom",
+    "yield": 3,
+    "ingredients": [
+      {
+        "item": 1475,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 6453,
+    "name": "Strong Anti-Venom",
+    "yield": 3,
+    "ingredients": [
+      {
+        "item": 1288,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 6662,
+    "name": "Elixir of Giant Growth",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 6522,
+        "quantity": 1
+      },
+      {
+        "item": 2449,
+        "quantity": 1
+      },
+      {
+        "item": 3371,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 6714,
+    "name": "Ez-Thro Dynamite",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 4364,
+        "quantity": 4
+      },
+      {
+        "item": 2592,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 7965,
+    "name": "Solid Weightstone",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 7912,
+        "quantity": 1
+      },
+      {
+        "item": 4306,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 8827,
+    "name": "Elixir of Water Walking",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 6370,
+        "quantity": 1
+      },
+      {
+        "item": 3357,
+        "quantity": 1
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 8949,
+    "name": "Elixir of Agility",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 3820,
+        "quantity": 1
+      },
+      {
+        "item": 3821,
+        "quantity": 1
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 8951,
+    "name": "Elixir of Greater Defense",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 3355,
+        "quantity": 1
+      },
+      {
+        "item": 3821,
+        "quantity": 1
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 9030,
+    "name": "Restorative Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 7067,
+        "quantity": 1
+      },
+      {
+        "item": 3821,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 9036,
+    "name": "Magic Resistance Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 3358,
+        "quantity": 1
+      },
+      {
+        "item": 8831,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 9088,
+    "name": "Gift of Arthas",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 8836,
+        "quantity": 1
+      },
+      {
+        "item": 8839,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 9144,
+    "name": "Wildvine Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 8153,
+        "quantity": 1
+      },
+      {
+        "item": 8831,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 9154,
+    "name": "Elixir of Detect Undead",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 8836,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 9155,
+    "name": "Arcane Elixir",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 8839,
+        "quantity": 1
+      },
+      {
+        "item": 3821,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 9172,
+    "name": "Invisibility Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 8845,
+        "quantity": 1
+      },
+      {
+        "item": 8838,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 9179,
+    "name": "Elixir of Greater Intellect",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 8839,
+        "quantity": 1
+      },
+      {
+        "item": 3358,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 9187,
+    "name": "Elixir of Greater Agility",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 8838,
+        "quantity": 1
+      },
+      {
+        "item": 3821,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 9224,
+    "name": "Elixir of Demonslaying",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 8846,
+        "quantity": 1
+      },
+      {
+        "item": 8845,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 9233,
+    "name": "Elixir of Detect Demon",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 8846,
+        "quantity": 2
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 9264,
+    "name": "Elixir of Shadow Power",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 8845,
+        "quantity": 3
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 10507,
+    "name": "Solid Dynamite",
+    "yield": 2,
+    "ingredients": [
+      {
+        "item": 10505,
+        "quantity": 1
+      },
+      {
+        "item": 4306,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 10562,
+    "name": "Hi-Explosive Bomb",
+    "yield": 4,
+    "ingredients": [
+      {
+        "item": 10561,
+        "quantity": 2
+      },
+      {
+        "item": 10560,
+        "quantity": 1
+      },
+      {
+        "item": 10505,
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item": 10592,
+    "name": "Catseye Elixir",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 3821,
+        "quantity": 1
+      },
+      {
+        "item": 3818,
+        "quantity": 1
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 10646,
+    "name": "Goblin Sapper Charge",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 4338,
+        "quantity": 1
+      },
+      {
+        "item": 10505,
+        "quantity": 3
+      },
+      {
+        "item": 10560,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 12190,
+    "name": "Dreamless Sleep Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 8831,
+        "quantity": 3
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 12210,
+    "name": "Roast Raptor",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 12184,
+        "quantity": 1
+      },
+      {
+        "item": 2692,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 12217,
+    "name": "Dragonbreath Chili",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 12037,
+        "quantity": 1
+      },
+      {
+        "item": 4402,
+        "quantity": 1
+      },
+      {
+        "item": 2692,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 12404,
+    "name": "Dense Sharpening Stone",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 12365,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 12643,
+    "name": "Dense Weightstone",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 12365,
+        "quantity": 1
+      },
+      {
+        "item": 14047,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 13443,
+    "name": "Superior Mana Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 8838,
+        "quantity": 2
+      },
+      {
+        "item": 8839,
+        "quantity": 2
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 13445,
+    "name": "Elixir of Superior Defense",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 13423,
+        "quantity": 2
+      },
+      {
+        "item": 8838,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 13446,
+    "name": "Major Healing Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 13464,
+        "quantity": 2
+      },
+      {
+        "item": 13465,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 13447,
+    "name": "Elixir of the Sages",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 13463,
+        "quantity": 1
+      },
+      {
+        "item": 13466,
+        "quantity": 2
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 13453,
+    "name": "Elixir of Brute Force",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 8846,
+        "quantity": 2
+      },
+      {
+        "item": 13466,
+        "quantity": 2
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 13455,
+    "name": "Greater Stoneshield Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 13423,
+        "quantity": 3
+      },
+      {
+        "item": 10620,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 13456,
+    "name": "Greater Frost Protection Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 7070,
+        "quantity": 1
+      },
+      {
+        "item": 13467,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 13458,
+    "name": "Greater Nature Protection Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 7067,
+        "quantity": 1
+      },
+      {
+        "item": 13463,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 13459,
+    "name": "Greater Shadow Protection Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 3824,
+        "quantity": 1
+      },
+      {
+        "item": 8836,
+        "quantity": 2
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 13460,
+    "name": "Greater Holy Protection Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 7069,
+        "quantity": 1
+      },
+      {
+        "item": 13464,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 13462,
+    "name": "Purification Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 13467,
+        "quantity": 2
+      },
+      {
+        "item": 13466,
+        "quantity": 2
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 13506,
+    "name": "Flask of Petrification",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 13423,
+        "quantity": 30
+      },
+      {
+        "item": 13465,
+        "quantity": 10
+      },
+      {
+        "item": 13468,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 13510,
+    "name": "Flask of the Titans",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 13464,
+        "quantity": 30
+      },
+      {
+        "item": 13423,
+        "quantity": 10
+      },
+      {
+        "item": 13468,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 13511,
+    "name": "Flask of Distilled Wisdom",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 8838,
+        "quantity": 30
+      },
+      {
+        "item": 13467,
+        "quantity": 10
+      },
+      {
+        "item": 13468,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 13512,
+    "name": "Flask of Supreme Power",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 13463,
+        "quantity": 30
+      },
+      {
+        "item": 13465,
+        "quantity": 10
+      },
+      {
+        "item": 13468,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 13513,
+    "name": "Flask of Chromatic Resistance",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 13467,
+        "quantity": 30
+      },
+      {
+        "item": 13465,
+        "quantity": 10
+      },
+      {
+        "item": 13468,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 13928,
+    "name": "Grilled Squid",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 13755,
+        "quantity": 1
+      },
+      {
+        "item": 3713,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 13929,
+    "name": "Hot Smoked Bass",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 13756,
+        "quantity": 1
+      },
+      {
+        "item": 2692,
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item": 13931,
+    "name": "Nightfin Soup",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 13759,
+        "quantity": 1
+      },
+      {
+        "item": 159,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 13934,
+    "name": "Mightfish Steak",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 13893,
+        "quantity": 1
+      },
+      {
+        "item": 2692,
+        "quantity": 1
+      },
+      {
+        "item": 3713,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 13935,
+    "name": "Baked Salmon",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 13889,
+        "quantity": 1
+      },
+      {
+        "item": 3713,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 14529,
+    "name": "Runecloth Bandage",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 14047,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 15993,
+    "name": "Thorium Grenade",
+    "yield": 3,
+    "ingredients": [
+      {
+        "item": 15994,
+        "quantity": 1
+      },
+      {
+        "item": 12359,
+        "quantity": 3
+      },
+      {
+        "item": 15992,
+        "quantity": 3
+      },
+      {
+        "item": 14047,
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item": 16023,
+    "name": "Masterwork Target Dummy",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 10561,
+        "quantity": 1
+      },
+      {
+        "item": 16000,
+        "quantity": 1
+      },
+      {
+        "item": 15994,
+        "quantity": 2
+      },
+      {
+        "item": 6037,
+        "quantity": 1
+      },
+      {
+        "item": 8170,
+        "quantity": 2
+      },
+      {
+        "item": 14047,
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "item": 17198,
+    "name": "Egg Nog",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 6889,
+        "quantity": 1
+      },
+      {
+        "item": 1179,
+        "quantity": 1
+      },
+      {
+        "item": 17196,
+        "quantity": 1
+      },
+      {
+        "item": 17194,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 17708,
+    "name": "Elixir of Frost Power",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 3819,
+        "quantity": 2
+      },
+      {
+        "item": 3358,
+        "quantity": 1
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 18045,
+    "name": "Tender Wolf Steak",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 12208,
+        "quantity": 1
+      },
+      {
+        "item": 3713,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 18253,
+    "name": "Major Rejuvenation Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 10286,
+        "quantity": 1
+      },
+      {
+        "item": 13464,
+        "quantity": 3
+      },
+      {
+        "item": 13463,
+        "quantity": 3
+      },
+      {
+        "item": 18256,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 18262,
+    "name": "Elemental Sharpening Stone",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 7067,
+        "quantity": 2
+      },
+      {
+        "item": 12365,
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item": 18294,
+    "name": "Elixir of Greater Water Breathing",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 7972,
+        "quantity": 1
+      },
+      {
+        "item": 8831,
+        "quantity": 2
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 18588,
+    "name": "Ez-Thro Dynamite II",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 10505,
+        "quantity": 1
+      },
+      {
+        "item": 4338,
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item": 18641,
+    "name": "Dense Dynamite",
+    "yield": 2,
+    "ingredients": [
+      {
+        "item": 15992,
+        "quantity": 2
+      },
+      {
+        "item": 14047,
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "item": 19440,
+    "name": "Powerful Anti-Venom",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 19441,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 20002,
+    "name": "Greater Dreamless Sleep Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 13463,
+        "quantity": 2
+      },
+      {
+        "item": 13464,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 20004,
+    "name": "Major Troll's Blood Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 8846,
+        "quantity": 1
+      },
+      {
+        "item": 13466,
+        "quantity": 2
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 20008,
+    "name": "Living Action Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 13467,
+        "quantity": 2
+      },
+      {
+        "item": 13465,
+        "quantity": 2
+      },
+      {
+        "item": 10286,
+        "quantity": 2
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 20746,
+    "name": "Lesser Wizard Oil",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 11137,
+        "quantity": 3
+      },
+      {
+        "item": 17035,
+        "quantity": 2
+      },
+      {
+        "item": 3372,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 20747,
+    "name": "Lesser Mana Oil",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 11176,
+        "quantity": 3
+      },
+      {
+        "item": 8831,
+        "quantity": 2
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 20750,
+    "name": "Wizard Oil",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 16204,
+        "quantity": 3
+      },
+      {
+        "item": 4625,
+        "quantity": 2
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 21072,
+    "name": "Smoked Sagefish",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 21071,
+        "quantity": 1
+      },
+      {
+        "item": 2678,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 21217,
+    "name": "Sagefish Delight",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 21153,
+        "quantity": 1
+      },
+      {
+        "item": 2692,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 21546,
+    "name": "Elixir of Greater Firepower",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 6371,
+        "quantity": 3
+      },
+      {
+        "item": 4625,
+        "quantity": 3
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 42125,
+    "name": "Healing Salve",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 42142,
+        "quantity": 4
+      },
+      {
+        "item": 42005,
+        "quantity": 2
+      },
+      {
+        "item": 3174,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 42126,
+    "name": "Potent Healing Salve",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 42005,
+        "quantity": 4
+      },
+      {
+        "item": 34001,
+        "quantity": 3
+      },
+      {
+        "item": 159,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 42127,
+    "name": "Superior Healing Salve",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 42005,
+        "quantity": 6
+      },
+      {
+        "item": 3357,
+        "quantity": 1
+      },
+      {
+        "item": 42143,
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "item": 42128,
+    "name": "Stabilizing Healing Salve",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 42005,
+        "quantity": 8
+      },
+      {
+        "item": 8831,
+        "quantity": 1
+      },
+      {
+        "item": 42145,
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "item": 42129,
+    "name": "Major Healing Salve",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 42005,
+        "quantity": 10
+      },
+      {
+        "item": 10286,
+        "quantity": 1
+      },
+      {
+        "item": 42146,
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "item": 42163,
+    "name": "Squid Eel Skewer",
+    "yield": 2,
+    "ingredients": [
+      {
+        "item": 13755,
+        "quantity": 1
+      },
+      {
+        "item": 13757,
+        "quantity": 1
+      },
+      {
+        "item": 2692,
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item": 42229,
+    "name": "Simple Slingshot",
+    "yield": 20,
+    "ingredients": [
+      {
+        "item": 51708,
+        "quantity": 4
+      },
+      {
+        "item": 42149,
+        "quantity": 2
+      },
+      {
+        "item": 42006,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 42233,
+    "name": "Weak Healing Salve",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 159,
+        "quantity": 1
+      },
+      {
+        "item": 42005,
+        "quantity": 2
+      },
+      {
+        "item": 42142,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 47410,
+    "name": "Concoction of the Emerald Mongoose",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 13452,
+        "quantity": 1
+      },
+      {
+        "item": 61224,
+        "quantity": 1
+      },
+      {
+        "item": 18256,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 47412,
+    "name": "Concoction of the Arcane Giant",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 9206,
+        "quantity": 1
+      },
+      {
+        "item": 13454,
+        "quantity": 1
+      },
+      {
+        "item": 18256,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 47414,
+    "name": "Concoction of the Dreamwater",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 12820,
+        "quantity": 1
+      },
+      {
+        "item": 61423,
+        "quantity": 1
+      },
+      {
+        "item": 18256,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 50237,
+    "name": "Elixir of Greater Nature Power",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 10286,
+        "quantity": 3
+      },
+      {
+        "item": 13464,
+        "quantity": 1
+      },
+      {
+        "item": 8838,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 51262,
+    "name": "Volatile Concoction",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 814,
+        "quantity": 1
+      },
+      {
+        "item": 730,
+        "quantity": 1
+      },
+      {
+        "item": 3371,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 53015,
+    "name": "Gurubashi Gumbo",
+    "yield": 5,
+    "ingredients": [
+      {
+        "item": 12037,
+        "quantity": 2
+      },
+      {
+        "item": 2692,
+        "quantity": 1
+      },
+      {
+        "item": 3713,
+        "quantity": 1
+      },
+      {
+        "item": 159,
+        "quantity": 1
+      },
+      {
+        "item": 55509,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 55046,
+    "name": "Elixir of Greater Frost Power",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 13467,
+        "quantity": 3
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 55048,
+    "name": "Elixir of Greater Arcane Power",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 8831,
+        "quantity": 3
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 60001,
+    "name": "Cleaning Cloth",
+    "yield": 2,
+    "ingredients": [
+      {
+        "item": 4306,
+        "quantity": 2
+      },
+      {
+        "item": 9260,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 60976,
+    "name": "Danonzo's Tel'Abim Surprise",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 60955,
+        "quantity": 1
+      },
+      {
+        "item": 3713,
+        "quantity": 1
+      },
+      {
+        "item": 10286,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 60977,
+    "name": "Danonzo's Tel'Abim Delight",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 60955,
+        "quantity": 1
+      },
+      {
+        "item": 3713,
+        "quantity": 1
+      },
+      {
+        "item": 13467,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 60978,
+    "name": "Danonzo's Tel'Abim Medley",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 60955,
+        "quantity": 1
+      },
+      {
+        "item": 3713,
+        "quantity": 1
+      },
+      {
+        "item": 13464,
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item": 61181,
+    "name": "Potion of Quickness",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 8846,
+        "quantity": 1
+      },
+      {
+        "item": 13465,
+        "quantity": 2
+      },
+      {
+        "item": 2459,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 61225,
+    "name": "Lucidity Potion",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 730,
+        "quantity": 1
+      },
+      {
+        "item": 13463,
+        "quantity": 1
+      },
+      {
+        "item": 8831,
+        "quantity": 1
+      },
+      {
+        "item": 8925,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 83309,
+    "name": "Empowering Herbal Salad",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 36668,
+        "quantity": 1
+      },
+      {
+        "item": 22529,
+        "quantity": 1
+      },
+      {
+        "item": 42000,
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "item": 84040,
+    "name": "Le Fishe Au Chocolat",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 13889,
+        "quantity": 1
+      },
+      {
+        "item": 3713,
+        "quantity": 1
+      },
+      {
+        "item": 61173,
+        "quantity": 1
+      },
+      {
+        "item": 13464,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "item": 84041,
+    "name": "Gilneas Hot Stew",
+    "yield": 1,
+    "ingredients": [
+      {
+        "item": 12203,
+        "quantity": 1
+      },
+      {
+        "item": 12205,
+        "quantity": 1
+      },
+      {
+        "item": 159,
+        "quantity": 1
+      }
+    ]
+  }
+]

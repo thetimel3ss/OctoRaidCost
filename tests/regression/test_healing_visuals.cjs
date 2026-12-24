@@ -1,0 +1,20 @@
+const assert=require('node:assert/strict'),C=require('../../analyzer/chronicle.js'),M=require('../../analyzer/model.js');
+const instance={players:{p:{name:'Player'},q:{name:'Recipient'}},encounters:[]},catalog={13446:{name:'Major Healing Potion'},23579:{name:'The McWeaksauce Classic'},14530:{name:'Heavy Runecloth Bandage'}},ctx={catalog,scan:{prices:{13446:{copper:10000},23579:{copper:12345},14530:{copper:10000}}},manual:{},policy:'minimum'};
+const event=(extra={})=>({encounter:'',consume:'use',evidence:'713a335c7225acba',player:'p',item:0,candidates:[13446,23579],spell:'Healing Potion',spell_id:17534,name:'',kind:2,confidence:3,consumed:Date.parse('2026-11-28T01:24:18.949Z'),observed:0,...extra});
+const analyze=events=>C.summarize(instance,events,catalog,{});
+let raid=analyze([event(),event({evidence:'d3af4c292d3a7894',kind:4})]),row=raid.ledger[0];
+assert.equal(raid.ledger.length,1);assert.equal(row.item,13446);assert.equal(row.quantity,1);assert.equal(row.status,'inferred');assert.equal(row.eligible,true);assert.deepEqual(row.candidates,[13446,23579]);assert.equal(row.selectionPolicy,'major-healing-preference-17534');assert(!M.needsReview(row));
+let result=M.calculate(raid,ctx,{includeEstimates:true});assert.equal(result.estimated,1);assert.equal(result.observed,0);
+raid=analyze([event(),event({evidence:'heal',kind:4}),event({consume:'second',evidence:'second',consumed:2000})]);assert.equal(M.calculate(raid,ctx,{includeEstimates:true}).estimated,2);
+row=analyze([event({item:23579,kind:1,confidence:1})]).ledger[0];assert.equal(row.item,23579);assert.equal(row.status,'observed');assert(!row.selectionPolicy);
+for(const extra of [{kind:7,consumed:0},{kind:4},{spell_id:17531},{candidates:[13446,23579,42]},{candidates:[]},{candidates:[23579]}])assert(!analyze([event(extra)]).ledger[0].selectionPolicy);
+raid=analyze([event()]);assert.equal(M.calculate(raid,ctx,{includeEstimates:true},{use:{item:23579,quantity:1}}).costs[0].item,23579);assert.equal(M.calculate(raid,ctx,{includeEstimates:true},{use:{exclude:true}}).costs.length,0);
+raid=analyze([event({spell:'Summon Holy Mount Visual',spell_id:31726,candidates:[51270,51702],kind:9})]);row=raid.ledger[0];assert(M.trackingPolicy(row).ignored);assert(!M.needsReview(row));result=M.calculate(raid,ctx,{includeEstimates:true});assert.equal(result.costs.length,0);assert.equal(result.usage.length,0);
+assert(M.trackingPolicy({name:'Summon Holy Mount Visual'}).ignored);
+assert(!M.trackingPolicy({item:13446,status:'observed',itemSource:'recorded',effectSpellId:31726,evidence:[{kind:1,spellId:0},{kind:3,spellId:31726}]}).only);
+assert(!M.trackingPolicy({item:13446,effectSpellId:31726,evidence:[{kind:2,spellId:17534}]}).only);
+raid=analyze([event({spell:'First Aid',spell_id:18610,candidates:[14530],kind:2}),event({player:'q',consume:'received',evidence:'received',spell:'First Aid',spell_id:18610,candidates:[14530],kind:3})]);
+const received=raid.ledger.find(r=>r.player==='q');assert(received.reason.includes('Another player may have applied'));assert(!received.eligible);assert(M.needsReview(received));result=M.calculate(raid,ctx,{includeEstimates:true});assert.equal(result.totals.find(t=>t.player==='q').total,0);assert.equal(result.totals.find(t=>t.player==='p').total,1);
+console.log('Healing preference, cast/heal deduplication, direct identities, cosmetic visual exclusion and bandage recipient/caster protection passed');
+
+raid=analyze([event({spell:'Extinguish',spell_id:24264,candidates:[19931],kind:9})]);row=raid.ledger[0];assert(M.trackingPolicy(row).ignored);assert(!M.needsReview(row));result=M.calculate(raid,ctx,{includeEstimates:true});assert.equal(result.costs.length,0);assert.equal(result.usage.length,0);assert.equal(M.unpricedItems(result,ctx).length,0);assert.equal(raid.ledger.length,1);assert(M.trackingPolicy({item:19931,name:'Gurubashi Mojo Madness'}).ignored);assert(!M.trackingPolicy({item:13446,effectSpellId:24264}).only);

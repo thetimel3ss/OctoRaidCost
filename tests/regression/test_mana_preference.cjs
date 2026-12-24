@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict'),C=require('../../analyzer/chronicle.js'),M=require('../../analyzer/model.js');
+const instance={players:{p:{name:'Hungrig'}},encounters:[]},catalog={13444:{name:'Major Mana Potion'},23578:{name:'Diet McWeaksauce'}},ctx={catalog,scan:{prices:{13444:{copper:20000}}},manual:{},policy:'minimum'};
+const event=(extra={})=>({encounter:'',consume:'use',evidence:'907912bad072ebe4',player:'p',item:0,candidates:[13444,23578],spell:'Restore Mana',spell_id:17531,name:'',kind:2,confidence:3,consumed:Date.parse('2026-11-22T14:05:27.646Z'),observed:0,...extra});
+const analyze=events=>C.summarize(instance,events,catalog,{});
+let raid=analyze([event()]),row=raid.ledger[0];
+assert.equal(row.item,13444);assert.equal(row.status,'inferred');assert.equal(row.eligible,true);assert.equal(row.itemSource,'effect');assert.deepEqual(row.candidates,[13444,23578]);assert.equal(row.selectionPolicy,'major-mana-preference-17531');assert(row.reason.includes('not direct identification'));assert(!M.needsReview(row));
+let totals=M.calculate(raid,ctx,{includeEstimates:true});assert.equal(totals.observed,0);assert.equal(totals.estimated,2);
+raid=analyze([event(),event({consume:'second',evidence:'second',consumed:Date.parse('2026-11-22T14:08:27.646Z')})]);assert.equal(M.calculate(raid,ctx,{includeEstimates:true}).estimated,4);
+row=analyze([event({item:23578,kind:1,confidence:1})]).ledger[0];assert.equal(row.item,23578);assert.equal(row.status,'observed');assert(!row.selectionPolicy);
+for(const extra of [{kind:7,consumed:0},{kind:3},{spell_id:17530},{candidates:[13444,23578,42]},{candidates:[23578]},{candidates:[]}])assert(!analyze([event(extra)]).ledger[0].selectionPolicy);
+row=analyze([event(),event({evidence:'contradiction',item:23578,kind:1,confidence:1})]).ledger[0];assert.equal(row.item,23578);assert(!row.selectionPolicy);
+raid=analyze([event()]);const override=M.calculate(raid,ctx,{includeEstimates:true},{use:{item:23578,quantity:1}});assert.equal(override.costs[0].item,23578);assert.equal(override.costs[0].status,'reviewed');assert.equal(M.calculate(raid,ctx,{includeEstimates:true},{use:{exclude:true}}).costs.length,0);
+console.log('Shared Restore Mana preference: exact pair, estimated spending, repeated uses, direct IDs, exclusions and manual overrides passed');

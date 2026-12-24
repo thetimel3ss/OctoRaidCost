@@ -1,0 +1,153 @@
+{
+  "source": "MP_wDoTigZRrLJb0",
+  "player": "0x000000003B9DF4EF",
+  "events": [
+    {
+      "encounter": "ca420246-64f5-4ae9-b296-3bf0c1018da3",
+      "consume": "b142809273972f98",
+      "evidence": "64678f506f1f3e23",
+      "player": "0x000000003B9DF4EF",
+      "item": 0,
+      "candidates": [
+        61224
+      ],
+      "name": "",
+      "spell": "Dreamshard Elixir",
+      "kind": 9,
+      "confidence": 2,
+      "consumed": 1795139986983,
+      "observed": 1795139986983,
+      "spell_id": 45427
+    },
+    {
+      "encounter": "ca420246-64f5-4ae9-b296-3bf0c1018da3",
+      "consume": "3db74d80811d2323",
+      "evidence": "65c357d6b55355fd",
+      "player": "0x000000003B9DF4EF",
+      "item": 0,
+      "candidates": [
+        8423
+      ],
+      "name": "",
+      "spell": "Infallible Mind",
+      "kind": 9,
+      "confidence": 2,
+      "consumed": 1795139989580,
+      "observed": 1795139989580,
+      "spell_id": 10692
+    },
+    {
+      "encounter": "ca420246-64f5-4ae9-b296-3bf0c1018da3",
+      "consume": "fb4d43d7709ceac1",
+      "evidence": "9cbb2a93e1d1db30",
+      "player": "0x000000003B9DF4EF",
+      "item": 0,
+      "candidates": [
+        20007
+      ],
+      "name": "",
+      "spell": "Mana Regeneration",
+      "kind": 9,
+      "confidence": 2,
+      "consumed": 1795139992110,
+      "observed": 1795139992110,
+      "spell_id": 24363
+    },
+    {
+      "encounter": "7317dbb4-c2de-4462-96f6-f2c46e18a610",
+      "consume": "3db74d80811d2323",
+      "evidence": "a361d8b44133d410",
+      "player": "0x000000003B9DF4EF",
+      "item": 8423,
+      "candidates": [],
+      "name": "Cerebral Cortex Compound",
+      "spell": "Infallible Mind",
+      "kind": 7,
+      "confidence": 2,
+      "consumed": 0,
+      "observed": 1795143409567,
+      "spell_id": 10692
+    },
+    {
+      "encounter": "7317dbb4-c2de-4462-96f6-f2c46e18a610",
+      "consume": "fb4d43d7709ceac1",
+      "evidence": "5c07c8b0dd95d261",
+      "player": "0x000000003B9DF4EF",
+      "item": 20007,
+      "candidates": [],
+      "name": "Mageblood Potion",
+      "spell": "Mana Regeneration",
+      "kind": 7,
+      "confidence": 2,
+      "consumed": 0,
+      "observed": 1795143409567,
+      "spell_id": 24363
+    },
+    {
+      "encounter": "7317dbb4-c2de-4462-96f6-f2c46e18a610",
+      "consume": "b142809273972f98",
+      "evidence": "461998244ce75590",
+      "player": "0x000000003B9DF4EF",
+      "item": 61224,
+      "candidates": [],
+      "name": "Dreamshard Elixir",
+      "spell": "Dreamshard Elixir",
+      "kind": 7,
+      "confidence": 2,
+      "consumed": 0,
+      "observed": 1795143409567,
+      "spell_id": 45427
+    },
+    {
+      "encounter": "70796dab-6582-45c6-bedd-3df065f6d606",
+      "consume": "c4c54bbeff0bd814",
+      "evidence": "6ad3675dd247b6a9",
+      "player": "0x000000003B9DF4EF",
+      "item": 0,
+      "candidates": [
+        20007
+      ],
+      "name": "",
+      "spell": "Mana Regeneration",
+      "kind": 9,
+      "confidence": 2,
+      "consumed": 1795143571574,
+      "observed": 1795143571574,
+      "spell_id": 24363
+    },
+    {
+      "encounter": "70796dab-6582-45c6-bedd-3df065f6d606",
+      "consume": "b6fe6dd27a85e16b",
+      "evidence": "1670be99c46f83c5",
+      "player": "0x000000003B9DF4EF",
+      "item": 0,
+      "candidates": [
+        61224
+      ],
+      "name": "",
+      "spell": "Dreamshard Elixir",
+      "kind": 9,
+      "confidence": 2,
+      "consumed": 1795143574979,
+      "observed": 1795143574979,
+      "spell_id": 45427
+    },
+    {
+      "encounter": "70796dab-6582-45c6-bedd-3df065f6d606",
+      "consume": "d47b35b0967d15d0",
+      "evidence": "4bf0b8a97827a6b8",
+      "player": "0x000000003B9DF4EF",
+      "item": 0,
+      "candidates": [
+        8423
+      ],
+      "name": "",
+      "spell": "Infallible Mind",
+      "kind": 9,
+      "confidence": 2,
+      "consumed": 1795143577804,
+      "observed": 1795143577804,
+      "spell_id": 10692
+    }
+  ]
+}

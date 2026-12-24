@@ -1,0 +1,22 @@
+const assert=require('node:assert/strict'),zlib=require('node:zlib');
+const C=require('../../analyzer/chronicle.js'),S=require('../../analyzer/shared-data.js');
+const vint=n=>{const b=[];while(n>127){b.push((n&127)|128);n=Math.floor(n/128);}b.push(n);return Buffer.from(b);};
+const blob=(n,b)=>Buffer.concat([vint(n*8+2),vint(b.length),b]);
+const integer=(n,v)=>Buffer.concat([vint(n*8),vint(v)]);
+(async()=>{
+ const spell=Buffer.concat([integer(1,24363),blob(2,Buffer.from('Mana Regeneration'))]);
+ const message=Buffer.concat([blob(2,Buffer.from('use1')),blob(3,Buffer.from('evidence1')),blob(4,Buffer.from('player')),integer(5,20007),blob(6,Buffer.concat([vint(20007),vint(13444)])),blob(7,spell),integer(8,9),integer(9,2),integer(10,1795139986983),integer(11,1795139986983)]);
+ const frame=Buffer.concat([vint(4),Buffer.from('boss'),vint(1000),vint(1),vint(message.length+vint(message.length).length),vint(message.length),message]);
+ const events=await C.decode(zlib.gzipSync(frame));assert.equal(events.length,1);assert.equal(events[0].consumed,1795139986983);assert.deepEqual(events[0].candidates,[20007,13444]);assert.equal(events[0].spell_id,24363);
+ assert.deepEqual(await C.decode(frame),events);
+ await assert.rejects(C.decode(zlib.gzipSync(frame.subarray(0,frame.length-1))));
+ await assert.rejects(C.decode(zlib.gzipSync(Buffer.concat([frame,Buffer.from([128])]))));
+ assert.throws(()=>C.fields(Buffer.from([0])));assert.throws(()=>C.fields(Buffer.from([15])));
+ assert.throws(()=>C.varint(Buffer.from([128]),0));
+ assert.throws(()=>S.parse('Items = { [1] = os.execute("x") }','Items'));
+ assert.throws(()=>S.parse('Items = { [1] = 2 + 3 }','Items'));
+ assert.throws(()=>S.parse('Items = { [1] = 2, [1] = 3 }','Items'));
+ assert.throws(()=>S.parse('Items = {} Other = {}','Items'));
+ const stream=new ReadableStream({start(c){c.enqueue(new Uint8Array(10));c.close();}});await assert.rejects(C.bounded(stream,5));
+ console.log('Browser gzip/protobuf framing, malformed inputs, limits and literal Lua parsing passed');
+})().catch(e=>{console.error(e);process.exitCode=1});

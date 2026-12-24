@@ -1,5 +1,13 @@
 -- Shared data for the addon and analyzer. Use literal tables only.
 OctoRaidCostItems = {
+  [6533] = {
+    ["name"] = "Aquadynamic Fish Attractor",
+    ["charges"] = 1,
+    ["auction"] = false,
+    ["vendorCopper"] = 250,
+    ["vendorBuyCount"] = 1,
+    ["useSpell"] = 8089,
+  },
   [3391] = {
     ["name"] = "Elixir of Ogre's Strength",
     ["charges"] = 1,

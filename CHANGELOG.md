@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.3 — 2026-12-24
+
+- Added a portable offline regression suite with a preserved Python reference analyzer, shared fixtures and continuous integration checks.
+- Added Aquadynamic Fish Attractor #6533 with its NPC base price of 2 silver 50 copper per unit, exact application spell #8089 and exclusion from AH searches.
+
 ## 0.8.2 — 2026-11-30
 
 - Removed the optional desktop scripts that opened the online analyzer.

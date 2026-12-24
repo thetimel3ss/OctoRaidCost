@@ -1,12 +1,12 @@
 # OctoRaidCost
 
-OctoRaidCost estimates the gold value of consumables used by each player in an OctoWoW raid. Collect prices in game, load a Chronicle raid in the analyzer, and review the quantities, costs and individual player reports.
+OctoRaidCost estimates the gold value of consumables used by each player in a Vanilla 1.12 raid. Collect prices in game, load a Chronicle raid in the analyzer, and review the quantities, costs and individual player reports.
 
 The amounts represent estimated replacement costs, not what players actually paid. The addon and analyzer interface are in English.
 
 ## Requirements
 
-- An English OctoWoW client.
+- An English client.
 - **Nampower enabled in the game client.** Installing its settings addon alone is not enough.
 - A current Chrome, Edge or Firefox browser. The analyzer runs online without Python or other installations.
 - An internet connection to load a raid published on a supported Chronicle server.
@@ -224,3 +224,5 @@ Snowball (#17202) uses the NPC base price of **20 copper per unit** (five for 1 
 Honeycomb Delight and Spiced Berries are included in ready-item AH searches. Honeycomb Delight is valued per unit from one Timbermaw Honeycomb plus one Timbermaw Sap, divided by ten output units. Timbermaw Honeycomb uses the NPC base price of 50 silver per unit. Spiced Berries produces one unit from one Sour Mountain Berry, one Remedy Herbs and two Hot Spices. Smart scan requests auctionable ingredients when finished-item prices are unavailable; NPC ingredients do not require AH searches.
 
 Elixir of Ogre's Strength (#3391) is identified by Strength #3164. Its Alchemy recipe produces one unit from one Earthroot, one Kingsblood and one Leaded Vial. Smart scan prefers the finished-item quotation and searches its auctionable ingredients only when that quotation is unavailable.
+
+Aquadynamic Fish Attractor (#6533) uses the NPC base price of 2 silver 50 copper per unit, before discounts. Each eligible recorded application consumes one unit. It is excluded from AH searches and does not trigger ingredient searches.

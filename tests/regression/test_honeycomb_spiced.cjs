@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),root=path.resolve(__dirname,'../..'),S=require('../../analyzer/shared-data.js'),M=require('../../analyzer/model.js'),C=require('../../analyzer/chronicle.js');
+const d=S.catalog(...['Catalog.lua','Recipes.lua','ItemNames.lua'].map(n=>fs.readFileSync(root+'/'+n,'utf8'))),ctx={catalog:d.items,recipes:d.recipes,manual:{},scan:{prices:{42016:{copper:20000},51711:{copper:10000},42005:{copper:2000}}}};
+assert.equal(d.recipes[42186].yield,10);assert.deepEqual(d.recipes[42186].ingredients.map(p=>[p.item,p.quantity]),[[42293,1],[42016,1]]);assert.equal(M.quote(42186,ctx).value,.25);
+assert.equal(d.recipes[42130].yield,1);assert.deepEqual(d.recipes[42130].ingredients.map(p=>[p.item,p.quantity]),[[51711,1],[42005,1],[2692,2]]);assert.equal(M.quote(42130,ctx).value,1.208);
+assert.equal(d.items[42293].vendorCopper,5000);assert.equal(d.items[42293].auction,false);assert.equal(d.items[42293].vendorBuyCount,1);
+for(const id of [42186,42130]){assert(!d.items[id].bop);assert.notEqual(d.items[id].auction,false);assert.equal(M.quote(id,{...ctx,scan:{prices:{[id]:{copper:777}}}}).value,.0777);assert.equal(M.quote(id,{...ctx,scan:{prices:{}}}).value,null);}
+const instance={players:{p:{name:'Player'}}};const event=(spell,extra={})=>({player:'p',consume:'one',evidence:'cast',encounter:'',item:0,candidates:[],kind:2,confidence:2,spell_id:spell,spell:'Food',consumed:1000,observed:1000,...extra});
+for(const candidates of [[],[42186]]){let raid=C.summarize(instance,[event(49015,{candidates})],d.items,d.itemNames);assert.equal(raid.ledger[0].item,42186);assert.equal(raid.ledger[0].status,'inferred');assert(raid.ledger[0].eligible);assert.equal(M.calculate(raid,ctx,{includeEstimates:true}).estimated,.25);}
+let raid=C.summarize(instance,[event(52817,{spell:'Spiced Berries'})],d.items,d.itemNames);assert.equal(raid.ledger[0].item,42130);assert.equal(M.calculate(raid,ctx,{includeEstimates:true}).estimated,1.208);
+for(const e of [event(999),event(999,{candidates:[42186,42130]})]){const r=C.summarize(instance,[e],d.items,d.itemNames);assert.equal(r.ledger[0].status,'recovery');assert.equal(M.calculate(r,ctx,{includeEstimates:true}).costs.length,0);}
+raid=C.summarize(instance,[event(49015,{kind:3})],d.items,d.itemNames);assert(!raid.ledger[0].eligible);assert(M.needsReview(raid.ledger[0]));
+console.log('Honeycomb/Spiced Berries: exact ingredients, 10/1 yields, NPC input, AH precedence, verified Food casts and generic/aura-only guards passed');
